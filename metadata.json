@@ -1,0 +1,6 @@
+{
+  "name": "CampusPass Android Studio & Firebase",
+  "description": "Complete Java, XML, and Firebase Android Studio project for student registration, authentication, and profile retrieval with an interactive emulator preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
